@@ -4,7 +4,5 @@
   "textFontFamily": "Times New Roman",
   "monospaceFontFamily": "Times New Roman",
   "cssTheme": "ITS Theme",
-  "enabledCssSnippets": [
-    "callout-customizer"
-  ]
+  "enabledCssSnippets": []
 }

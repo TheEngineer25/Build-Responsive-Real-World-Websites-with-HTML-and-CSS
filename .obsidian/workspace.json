@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "f43870b1af3afd98",
+    "type": "split",
+    "children": [
+      {
+        "id": "be42f8e744ce4686",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "afb727ac12d28706",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "73ac4610666520f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "1f19b3e928799009",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e10dc5d1103efaaa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f7480517d7cc194f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "080791e7c5f05e63",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "3b09adfff84d0934",
+    "type": "split",
+    "children": [
+      {
+        "id": "4cc6f0b3ed35a73f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b3ca69a5661b909a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "e389f6680aef72d7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "457972994b2cac5e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cf3f3548380c5f5a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "906a04b9cc37d14d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "e10dc5d1103efaaa",
+  "lastOpenFiles": [
+    "Упражнения/The Code Magazine - HTML part/index.html",
+    "Упражнения/The Code Magazine - HTML part/related-3.jpg",
+    "Упражнения/The Code Magazine - HTML part/related-2.jpg",
+    "Упражнения/The Code Magazine - HTML part/related-1.jpg",
+    "Упражнения/The Code Magazine - HTML part/post-img.jpg",
+    "Упражнения/The Code Magazine - HTML part/laura-jones.jpg",
+    "Упражнения/The Code Magazine - HTML part/content.txt",
+    "Упражнения/The Code Magazine - HTML part/challenges.jpg",
+    "Упражнения/The Code Magazine - HTML part/02-HTML-Fundamentals/related-3.jpg",
+    "Упражнения/The Code Magazine - HTML part/02-HTML-Fundamentals/related-2.jpg",
+    "Упражнения/The Code Magazine - HTML part/02-HTML-Fundamentals/related-1.jpg",
+    "Упражнения/The Code Magazine - HTML part/02-HTML-Fundamentals/post-img.jpg",
+    "Упражнения/The Code Magazine - HTML part/02-HTML-Fundamentals/content.txt",
+    "Упражнения/The Code Magazine - HTML part/02-HTML-Fundamentals",
+    "Упражнения/The Code Magazine - HTML part",
+    "Упражнения/Нова папка"
+  ]
+}

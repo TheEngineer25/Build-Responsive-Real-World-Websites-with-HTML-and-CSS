@@ -3,11 +3,13 @@
   "showRecentSubmenu": true,
   "recentLimit": 12,
   "recentIcons": [
+    "laptop",
     "triangle-alert",
     "alert-circle"
   ],
   "usedColors": [
-    "e9973f"
+    "e9973f",
+    "a882ff"
   ],
   "gridSize": "medium",
   "presets": [],

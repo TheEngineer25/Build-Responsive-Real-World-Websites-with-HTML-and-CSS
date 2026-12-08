@@ -1,68 +1,33 @@
-.lesson-cards {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 14px;
-  width: 100%;
-  margin: 20px 0 28px;
-}
-
-.lesson-cards > .lesson-card {
-  display: flex !important;
-  flex: none !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  min-height: 120px;
-  box-sizing: border-box;
-  flex-direction: column;
-  justify-content: center;
+/* Икони в плочките */
+.lesson-card-icon {
+  display: flex;
   align-items: center;
-  text-align: center;
-  padding: 18px 14px;
-  border: 1px solid var(--background-modifier-border);
-  border-radius: 12px;
-  background: var(--background-secondary);
-}
-
-.lesson-card-label {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
   margin-bottom: 12px;
-  opacity: 0.75;
 }
 
-.lesson-card-value {
-  font-size: 15px;
-  font-weight: 700;
-  line-height: 1.4;
+.lesson-card-icon svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.lesson-card.course {
-  border-top: 4px solid #4386d8;
-}
-
-.lesson-card.course .lesson-card-label {
+/* Цвят на иконите */
+.lesson-card.course .lesson-card-icon {
   color: #4386d8;
 }
 
-.lesson-card.topic {
-  border-top: 4px solid #9b78df;
-}
-
-.lesson-card.topic .lesson-card-label {
+.lesson-card.topic .lesson-card-icon {
   color: #9b78df;
 }
 
-.lesson-card.level {
-  border-top: 4px solid #43a77b;
-}
-
-.lesson-card.level .lesson-card-label {
+.lesson-card.level .lesson-card-icon {
   color: #43a77b;
-}
-
-@media (max-width: 600px) {
-  .lesson-cards {
-    grid-template-columns: 1fr !important;
-  }
 }

@@ -11,114 +11,128 @@
   color: #ffae57 !important;
 }
 
+.markdown-source-view.mod-cm6 .cm-header {
+  color: #ffae57 !important;
+}
+
 /* =========================================
    2. УЧЕБНИ ПЛОЧКИ
    ========================================= */
 
+/* ОСНОВНА ПОДРЕДБА */
+
 .markdown-rendered .lesson-cards {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-auto-flow: column !important;
   gap: 16px !important;
   width: 100% !important;
-  align-items: stretch !important;
   margin: 20px 0 !important;
+  align-items: stretch !important;
 }
 
 .markdown-rendered .lesson-cards > .lesson-card {
   display: flex !important;
   flex-direction: column !important;
-  align-items: flex-start !important;
   width: 100% !important;
   min-width: 0 !important;
+  max-width: none !important;
   margin: 0 !important;
-  box-sizing: border-box !important;
   padding: 18px !important;
-  border-radius: 12px !important;
+  box-sizing: border-box !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
 }
 
-/* Цветове на плочките */
+/* УЧЕБЕН КУРС */
 
-.markdown-rendered .lesson-card.course {
+.markdown-rendered .lesson-cards > .lesson-card.course {
   background: rgba(67, 134, 216, 0.14) !important;
   border: 1px solid rgba(67, 134, 216, 0.35) !important;
   border-top: 4px solid rgba(67, 134, 216, 0.14) !important;
 }
 
-.markdown-rendered .lesson-card.topic {
+/* ТЕМА */
+
+.markdown-rendered .lesson-cards > .lesson-card.topic {
   background: rgba(155, 120, 223, 0.14) !important;
   border: 1px solid rgba(155, 120, 223, 0.35) !important;
   border-top: 4px solid rgba(155, 120, 223, 0.14) !important;
 }
 
-.markdown-rendered .lesson-card.level {
+/* НИВО */
+
+.markdown-rendered .lesson-cards > .lesson-card.level {
   background: rgba(67, 167, 123, 0.14) !important;
   border: 1px solid rgba(67, 167, 123, 0.35) !important;
   border-top: 4px solid rgba(67, 167, 123, 0.14) !important;
 }
 
-/* Икони на плочките */
+/* ИКОНИ */
 
 .lesson-card-icon {
-  width: 30px;
-  height: 30px;
-  margin-bottom: 12px;
+  width: 30px !important;
+  height: 30px !important;
+  margin-bottom: 12px !important;
+  flex-shrink: 0 !important;
 }
 
 .lesson-card-icon svg {
-  width: 100%;
-  height: 100%;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
 }
 
 .lesson-card.course .lesson-card-icon {
-  color: #4386d8;
+  color: #4386d8 !important;
 }
 
 .lesson-card.topic .lesson-card-icon {
-  color: #9b78df;
+  color: #9b78df !important;
 }
 
 .lesson-card.level .lesson-card-icon {
-  color: #43a77b;
+  color: #43a77b !important;
 }
 
-/* Текст в плочките */
+/* ТЕКСТ */
 
 .lesson-card-label {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  margin-bottom: 7px;
-  opacity: 0.85;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  margin-bottom: 7px !important;
+  opacity: 0.85 !important;
 }
 
 .lesson-card-value {
-  font-size: 15px;
-  font-weight: 700;
-  line-height: 1.4;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+  overflow-wrap: anywhere !important;
 }
 
 .lesson-card.course .lesson-card-value {
   font-size: 12px !important;
   line-height: 1.35 !important;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.2px !important;
 }
 
 /* =========================================
    3. CALLOUT БЛОКОВЕ
    ========================================= */
 
-/* Общ фон и форма */
+/* ОБЩО ОФОРМЛЕНИЕ */
 
 .callout[data-callout="info"],
 .callout[data-callout="warning"],
 .callout[data-callout="tip"] {
   background: #292d35 !important;
-  border: none !important;
   border-radius: 12px !important;
   box-shadow: none !important;
   margin: 12px 0 20px !important;
@@ -128,6 +142,7 @@
 
 .callout[data-callout="info"] {
   --callout-color: 99, 179, 237;
+  border: none !important;
   border-left: 5px solid #63b3ed !important;
 }
 
@@ -135,6 +150,7 @@
 
 .callout[data-callout="warning"] {
   --callout-color: 255, 174, 87;
+  border: none !important;
   border-left: 5px solid #ffae57 !important;
 }
 
@@ -142,10 +158,11 @@
 
 .callout[data-callout="tip"] {
   --callout-color: 101, 214, 166;
+  border: none !important;
   border-left: 5px solid #65d6a6 !important;
 }
 
-/* Заглавия на callout блоковете */
+/* ЗАГЛАВИЯ */
 
 .callout[data-callout="info"] .callout-title {
   color: #63b3ed !important;
@@ -159,7 +176,7 @@
   color: #65d6a6 !important;
 }
 
-/* Икони на callout блоковете */
+/* ИКОНИ */
 
 .callout[data-callout="info"] .callout-icon {
   color: #63b3ed !important;
@@ -173,7 +190,7 @@
   color: #65d6a6 !important;
 }
 
-/* Размер на иконите */
+/* РАЗМЕР НА ИКОНИТЕ */
 
 .callout[data-callout="info"] .callout-icon svg,
 .callout[data-callout="warning"] .callout-icon svg,
@@ -183,7 +200,7 @@
   stroke-width: 2.2px !important;
 }
 
-/* Съдържание на блоковете */
+/* СЪДЪРЖАНИЕ */
 
 .callout[data-callout="info"] .callout-content,
 .callout[data-callout="warning"] .callout-content,
@@ -192,20 +209,23 @@
   color: #f0f3f7 !important;
 }
 
-/* =========================================
-   4. ЗАГЛАВИЯ В РЕДАКТОРА
-   ========================================= */
-
-.markdown-source-view.mod-cm6 .cm-header {
-  color: #ffae57 !important;
+.markdown-preview-view .lesson-cards > div.lesson-card.course,
+.markdown-reading-view .lesson-cards > div.lesson-card.course {
+  background-color: rgba(67, 134, 216, 0.22) !important;
+  border: 1px solid #4386d8 !important;
+  border-radius: 14px !important;
 }
 
-/* =========================================
-   5. АДАПТИВНОСТ ЗА ПО-МАЛЪК ЕКРАН
-   ========================================= */
+.markdown-preview-view .lesson-cards > div.lesson-card.topic,
+.markdown-reading-view .lesson-cards > div.lesson-card.topic {
+  background-color: rgba(155, 120, 223, 0.22) !important;
+  border: 1px solid #9b78df !important;
+  border-radius: 14px !important;
+}
 
-@media (max-width: 700px) {
-  .markdown-rendered .lesson-cards {
-    grid-template-columns: 1fr !important;
-  }
+.markdown-preview-view .lesson-cards > div.lesson-card.level,
+.markdown-reading-view .lesson-cards > div.lesson-card.level {
+  background-color: rgba(67, 167, 123, 0.22) !important;
+  border: 1px solid #43a77b !important;
+  border-radius: 14px !important;
 }

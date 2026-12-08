@@ -1,108 +1,72 @@
-/* Контейнер */
-.lesson-cards {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-  width: 100%;
-  margin: 24px 0;
+/* =========================================
+   1. ЗАГЛАВИЯ НА ЛЕКЦИИТЕ
+   ========================================= */
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  color: #ffae57 !important;
 }
 
-/* Общ стил за трите плочки */
-.lesson-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  box-sizing: border-box;
-  width: 100%;
-  height: 130px;
-  min-width: 0;
-  padding: 16px;
-  margin: 0;
-  border: 1px solid var(--background-modifier-border);
-  border-radius: 12px;
-  background: var(--background-secondary);
-  text-align: center;
-}
+/* =========================================
+   2. УЧЕБНИ ПЛОЧКИ
+   ========================================= */
 
-/* Заглавия */
-.lesson-card-label {
-  margin-bottom: 12px;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-/* Съдържание */
-.lesson-card-value {
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.4;
-}
-
-/* Първа плочка - синя */
-.lesson-card.course {
-  border-top: 4px solid #4386d8;
-}
-
-.lesson-card.course .lesson-card-label {
-  color: #4386d8;
-}
-
-/* Втора плочка - лилава */
-.lesson-card.topic {
-  border-top: 4px solid #9b78df;
-}
-
-.lesson-card.topic .lesson-card-label {
-  color: #9b78df;
-}
-
-/* Трета плочка - зелена */
-.lesson-card.level {
-  border-top: 4px solid #43a77b;
-}
-
-.lesson-card.level .lesson-card-label {
-  color: #43a77b;
-}
-
-/* Мобилни екрани */
-@media (max-width: 600px) {
-  .lesson-cards {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* Принудително подреждане на плочките в един ред */
 .markdown-rendered .lesson-cards {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 14px !important;
+  gap: 16px !important;
   width: 100% !important;
+  align-items: stretch !important;
+  margin: 20px 0 !important;
 }
 
 .markdown-rendered .lesson-cards > .lesson-card {
   display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
   width: 100% !important;
   min-width: 0 !important;
   margin: 0 !important;
+  box-sizing: border-box !important;
+  padding: 18px !important;
+  border-radius: 12px !important;
 }
 
-/* Икони в плочките */
+/* Цветове на плочките */
+
+.markdown-rendered .lesson-card.course {
+  background: rgba(67, 134, 216, 0.14) !important;
+  border: 1px solid rgba(67, 134, 216, 0.35) !important;
+  border-top: 4px solid rgba(67, 134, 216, 0.14) !important;
+}
+
+.markdown-rendered .lesson-card.topic {
+  background: rgba(155, 120, 223, 0.14) !important;
+  border: 1px solid rgba(155, 120, 223, 0.35) !important;
+  border-top: 4px solid rgba(155, 120, 223, 0.14) !important;
+}
+
+.markdown-rendered .lesson-card.level {
+  background: rgba(67, 167, 123, 0.14) !important;
+  border: 1px solid rgba(67, 167, 123, 0.35) !important;
+  border-top: 4px solid rgba(67, 167, 123, 0.14) !important;
+}
+
+/* Икони на плочките */
+
 .lesson-card-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 42px;
-  height: 42px;
+  width: 30px;
+  height: 30px;
   margin-bottom: 12px;
 }
 
 .lesson-card-icon svg {
-  display: block;
-  width: 30px;
-  height: 30px;
+  width: 100%;
+  height: 100%;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.8;
@@ -110,7 +74,6 @@
   stroke-linejoin: round;
 }
 
-/* Цвят на иконите */
 .lesson-card.course .lesson-card-icon {
   color: #4386d8;
 }
@@ -123,280 +86,126 @@
   color: #43a77b;
 }
 
-/* Хоризонтално подреждане на плочките */
-.markdown-rendered .lesson-cards {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 16px !important;
-  width: 100% !important;
+/* Текст в плочките */
+
+.lesson-card-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 7px;
+  opacity: 0.85;
 }
 
-.markdown-rendered .lesson-cards > .lesson-card {
-  display: flex !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  margin: 0 !important;
+.lesson-card-value {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
 }
 
-/* По-компактен текст в плочката за учебния курс */
 .lesson-card.course .lesson-card-value {
   font-size: 12px !important;
   line-height: 1.35 !important;
   letter-spacing: 0.2px;
 }
 
-/* Синя плочка */
-.lesson-cards > .lesson-card.course {
-  background: rgba(67, 134, 216, 0.14) !important;
-  border-top: 4px solid rgba(67, 134, 216, 0.14) !important;
-}
+/* =========================================
+   3. CALLOUT БЛОКОВЕ
+   ========================================= */
 
-/* Лилава плочка */
-.lesson-cards > .lesson-card.topic {
-  background: rgba(155, 120, 223, 0.14) !important;
-  border-top: 4px solid rgba(155, 120, 223, 0.14) !important;
-}
-
-/* Зелена плочка */
-.lesson-cards > .lesson-card.level {
-  background: rgba(67, 167, 123, 0.14) !important;
-  border-top: 4px solid rgba(67, 167, 123, 0.14) !important;
-}
-
-/* =================================
-   ЗАГЛАВИЯ - FIELD LIGHTS ORANGE
-================================= */
-
-/* Заглавия в лекциите */
-.markdown-rendered h1,
-.markdown-rendered h2,
-.markdown-rendered h3,
-.markdown-rendered h4,
-.markdown-rendered h5,
-.markdown-rendered h6 {
-  color: #ffae57 !important;
-}
-
-/* Заглавия на Callouts */
-.markdown-rendered .callout-title-inner {
-  color: #ffae57 !important;
-}
-
-/* Заглавия в Live Preview */
-.markdown-source-view.mod-cm6 .cm-header {
-  color: #ffae57 !important;
-}
-
-/* INFO, WARNING, TIP - BLUE-GRAY STYLE */
+/* Общ фон и форма */
 
 .callout[data-callout="info"],
 .callout[data-callout="warning"],
 .callout[data-callout="tip"] {
-  --callout-color: 255, 174, 87;
-  background: #344b63 !important;
-  border: none !important;
-  border-left: 5px solid #ffae57 !important;
-  border-radius: 12px !important;
-  box-shadow: none !important;
-}
-
-/* Заглавия */
-.callout[data-callout="info"] .callout-title,
-.callout[data-callout="warning"] .callout-title,
-.callout[data-callout="tip"] .callout-title {
-  background: transparent !important;
-  color: #ffae57 !important;
-  padding: 12px 14px 6px !important;
-}
-
-/* Текст на заглавията */
-.callout .callout-title-inner {
-  color: #ffae57 !important;
-  font-weight: 700 !important;
-}
-
-/* Икони */
-.callout[data-callout="info"] .callout-icon,
-.callout[data-callout="warning"] .callout-icon,
-.callout[data-callout="tip"] .callout-icon {
-  color: #ffae57 !important;
-}
-
-/* Съдържание */
-.callout[data-callout="info"] .callout-content,
-.callout[data-callout="warning"] .callout-content,
-.callout[data-callout="tip"] .callout-content {
-  background: transparent !important;
-  color: #f0f3f7 !important;
-  padding: 4px 14px 14px !important;
-}
-
-/* INFO, WARNING, TIP - FIELD LIGHTS STYLE */
-
-.callout[data-callout="info"],
-.callout[data-callout="warning"],
-.callout[data-callout="tip"] {
-  --callout-color: 255, 174, 87;
-  background: #1e1e1e !important;
-  border: none !important;
-  border-left: 5px solid #ffae57 !important;
-  border-radius: 12px !important;
-  box-shadow: none !important;
-}
-
-/* Заглавия */
-.callout[data-callout="info"] .callout-title,
-.callout[data-callout="warning"] .callout-title,
-.callout[data-callout="tip"] .callout-title {
-  background: transparent !important;
-  color: #ffae57 !important;
-  padding: 12px 14px 6px !important;
-}
-
-/* Текст на заглавията */
-.callout .callout-title-inner {
-  color: #ffae57 !important;
-  font-weight: 700 !important;
-}
-
-/* Икони */
-.callout[data-callout="info"] .callout-icon,
-.callout[data-callout="warning"] .callout-icon,
-.callout[data-callout="tip"] .callout-icon {
-  color: #ffae57 !important;
-}
-
-/* Съдържание */
-.callout[data-callout="info"] .callout-content,
-.callout[data-callout="warning"] .callout-content,
-.callout[data-callout="tip"] .callout-content {
-  background: transparent !important;
-  color: #f0f3f7 !important;
-  padding: 4px 14px 14px !important;
-}
-
-/* INFO, WARNING, TIP - FIELD LIGHTS STYLE */
-
-.callout[data-callout="info"],
-.callout[data-callout="warning"],
-.callout[data-callout="tip"] {
-  --callout-color: 255, 174, 87;
   background: #292d35 !important;
   border: none !important;
-  border-left: 5px solid #ffae57 !important;
   border-radius: 12px !important;
   box-shadow: none !important;
-}
-
-/* Заглавия */
-.callout[data-callout="info"] .callout-title,
-.callout[data-callout="warning"] .callout-title,
-.callout[data-callout="tip"] .callout-title {
-  background: transparent !important;
-  color: #ffae57 !important;
-  padding: 12px 14px 6px !important;
-}
-
-/* Текст на заглавията */
-.callout .callout-title-inner {
-  color: #ffae57 !important;
-  font-weight: 700 !important;
-}
-
-/* Икони */
-.callout[data-callout="info"] .callout-icon,
-.callout[data-callout="warning"] .callout-icon,
-.callout[data-callout="tip"] .callout-icon {
-  color: #ffae57 !important;
-}
-
-/* Съдържание */
-.callout[data-callout="info"] .callout-content,
-.callout[data-callout="warning"] .callout-content,
-.callout[data-callout="tip"] .callout-content {
-  background: transparent !important;
-  color: #f0f3f7 !important;
-  padding: 4px 14px 14px !important;
-}
-
-/* ЗАГЛАВИЯ ИЗВЪН БЛОКОВЕТЕ */
-
-.markdown-rendered h3 {
-  font-weight: 700 !important;
-  margin-bottom: 10px !important;
+  margin: 12px 0 20px !important;
 }
 
 /* ВАЖНО - СИНЬО */
-
-.markdown-rendered h3:has(+ .callout[data-callout="info"]) {
-  color: #63b3ed !important;
-}
-
-/* ЗАДЪЛЖИТЕЛНО ДА СЕ ЗНАЕ - ОРАНЖЕВО */
-
-.markdown-rendered h3:has(+ .callout[data-callout="warning"]) {
-  color: #ffae57 !important;
-}
-
-/* ОБЪРНИ ВНИМАНИЕ - ЗЕЛЕНО */
-
-.markdown-rendered h3:has(+ .callout[data-callout="tip"]) {
-  color: #65d6a6 !important;
-}
-
-/* ОБЩА ОСНОВА НА БЛОКОВЕТЕ */
-
-.callout[data-callout="info"],
-.callout[data-callout="warning"],
-.callout[data-callout="tip"] {
-  background: #292d35 !important;
-  border: none !important;
-  border-radius: 12px !important;
-  box-shadow: none !important;
-}
-
-/* ВАЖНО - СИНЯ ЛЯВА ЛИНИЯ И ИКОНА */
 
 .callout[data-callout="info"] {
   --callout-color: 99, 179, 237;
   border-left: 5px solid #63b3ed !important;
 }
 
-/* ЗАДЪЛЖИТЕЛНО ДА СЕ ЗНАЕ - ОРАНЖЕВА ЛЯВА ЛИНИЯ И ИКОНА */
+/* ЗАДЪЛЖИТЕЛНО ДА СЕ ЗНАЕ - ОРАНЖЕВО */
 
 .callout[data-callout="warning"] {
   --callout-color: 255, 174, 87;
   border-left: 5px solid #ffae57 !important;
 }
 
-/* ОБЪРНИ ВНИМАНИЕ - ЗЕЛЕНА ЛЯВА ЛИНИЯ И ИКОНА */
+/* ОБЪРНИ ВНИМАНИЕ - ЗЕЛЕНО */
 
 .callout[data-callout="tip"] {
   --callout-color: 101, 214, 166;
   border-left: 5px solid #65d6a6 !important;
 }
 
-/* ИКОНИТЕ ОСТАВАТ ВИДИМИ */
+/* Заглавия на callout блоковете */
 
-.callout .callout-title {
-  display: flex !important;
-  background: transparent !important;
+.callout[data-callout="info"] .callout-title {
+  color: #63b3ed !important;
 }
 
-.callout .callout-icon {
-  opacity: 1 !important;
+.callout[data-callout="warning"] .callout-title {
+  color: #ffae57 !important;
 }
 
-/* СКРИВАМЕ САМО ВЪТРЕШНИЯ ТЕКСТ НА ЗАГЛАВИЕТО */
-
-.callout .callout-title-inner {
-  display: none !important;
+.callout[data-callout="tip"] .callout-title {
+  color: #65d6a6 !important;
 }
 
-/* ТЕКСТ В БЛОКОВЕТЕ */
+/* Икони на callout блоковете */
 
-.callout .callout-content {
+.callout[data-callout="info"] .callout-icon {
+  color: #63b3ed !important;
+}
+
+.callout[data-callout="warning"] .callout-icon {
+  color: #ffae57 !important;
+}
+
+.callout[data-callout="tip"] .callout-icon {
+  color: #65d6a6 !important;
+}
+
+/* Размер на иконите */
+
+.callout[data-callout="info"] .callout-icon svg,
+.callout[data-callout="warning"] .callout-icon svg,
+.callout[data-callout="tip"] .callout-icon svg {
+  width: 20px !important;
+  height: 20px !important;
+  stroke-width: 2.2px !important;
+}
+
+/* Съдържание на блоковете */
+
+.callout[data-callout="info"] .callout-content,
+.callout[data-callout="warning"] .callout-content,
+.callout[data-callout="tip"] .callout-content {
   background: transparent !important;
   color: #f0f3f7 !important;
-  padding: 8px 16px 14px !important;
+}
+
+/* =========================================
+   4. ЗАГЛАВИЯ В РЕДАКТОРА
+   ========================================= */
+
+.markdown-source-view.mod-cm6 .cm-header {
+  color: #ffae57 !important;
+}
+
+/* =========================================
+   5. АДАПТИВНОСТ ЗА ПО-МАЛЪК ЕКРАН
+   ========================================= */
+
+@media (max-width: 700px) {
+  .markdown-rendered .lesson-cards {
+    grid-template-columns: 1fr !important;
+  }
 }

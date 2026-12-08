@@ -11,14 +11,10 @@
             "id": "b40a7b7c2e590a7e",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01. Въведение в HTML/02. HTML структура на документа.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "02. HTML структура на документа"
+              "title": "New tab"
             }
           }
         ]
@@ -99,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "01. Въведение в HTML/02. HTML структура на документа.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +113,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "01. Въведение в HTML/02. HTML структура на документа.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -189,8 +183,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b40a7b7c2e590a7e",
+  "active": "e10dc5d1103efaaa",
   "lastOpenFiles": [
+    "Шаблони",
+    "Нова папка",
     "01. Въведение в HTML/01. Въведение в HTML.md",
     "01. Въведение в HTML/02. HTML структура на документа.md",
     "Изображения/5.png",

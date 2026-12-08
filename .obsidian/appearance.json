@@ -4,5 +4,7 @@
   "textFontFamily": "Times New Roman",
   "monospaceFontFamily": "Times New Roman",
   "cssTheme": "",
-  "enabledCssSnippets": []
+  "enabledCssSnippets": [
+    "notes"
+  ]
 }

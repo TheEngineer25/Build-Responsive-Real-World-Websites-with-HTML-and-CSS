@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "be42f8e744ce4686",
+        "id": "71f7d9628bbd1811",
         "type": "tabs",
         "children": [
           {
-            "id": "70d1322ba1968b9a",
+            "id": "cc860bcfa5933754",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "Шаблони/Шаблон - HTML.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -190,10 +190,13 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "70d1322ba1968b9a",
+  "active": "cc860bcfa5933754",
   "lastOpenFiles": [
-    "01. Въведение в HTML/01. тест.md",
+    "01. Въведение в HTML/01. t.md",
+    "01. Въведение в HTML/тест.md",
     "Шаблони/Шаблон - HTML.md",
+    "01. Въведение в HTML/01. тест.md",
+    "01. Въведение в HTML/02. test.md",
     "01. Въведение в HTML/въведение.md",
     "01. Въведение в HTML/02. HTML структура на документа.md",
     "Шаблони",

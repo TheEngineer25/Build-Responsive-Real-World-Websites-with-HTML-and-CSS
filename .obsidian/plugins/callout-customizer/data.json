@@ -1,0 +1,16 @@
+{
+  "addContextMenuItem": true,
+  "showRecentSubmenu": true,
+  "recentLimit": 12,
+  "recentIcons": [
+    "alert-circle",
+    "triangle-alert"
+  ],
+  "usedColors": [
+    "e9973f"
+  ],
+  "gridSize": "medium",
+  "presets": [],
+  "customTypes": [],
+  "customIcons": []
+}

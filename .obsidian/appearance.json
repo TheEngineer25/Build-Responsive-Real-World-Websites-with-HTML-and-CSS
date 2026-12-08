@@ -1,6 +1,7 @@
 {
   "showRibbon": false,
-  "theme": "obsidian",
+  "theme": "moonstone",
   "textFontFamily": "Times New Roman",
-  "monospaceFontFamily": "Times New Roman"
+  "monospaceFontFamily": "Times New Roman",
+  "cssTheme": "ITS Theme"
 }

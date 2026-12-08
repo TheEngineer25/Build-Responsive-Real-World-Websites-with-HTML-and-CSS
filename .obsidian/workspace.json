@@ -11,10 +11,14 @@
             "id": "afb727ac12d28706",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "01. Въведение в HTML/01. Въведение в HTML.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "01. Въведение в HTML"
             }
           }
         ]
@@ -79,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "3b09adfff84d0934",
@@ -95,6 +100,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "01. Въведение в HTML/01. Въведение в HTML.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +119,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "01. Въведение в HTML/01. Въведение в HTML.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "01. Въведение в HTML/01. Въведение в HTML.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -182,8 +190,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e10dc5d1103efaaa",
+  "active": "afb727ac12d28706",
   "lastOpenFiles": [
+    "01. Въведение в HTML/01. Въведение в HTML.md",
     "Упражнения/The Code Magazine - HTML part/index.html",
     "Упражнения/The Code Magazine - HTML part/related-3.jpg",
     "Упражнения/The Code Magazine - HTML part/related-2.jpg",

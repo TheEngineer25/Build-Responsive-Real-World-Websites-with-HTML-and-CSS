@@ -3,8 +3,8 @@
   "showRecentSubmenu": true,
   "recentLimit": 12,
   "recentIcons": [
-    "alert-circle",
-    "triangle-alert"
+    "triangle-alert",
+    "alert-circle"
   ],
   "usedColors": [
     "e9973f"

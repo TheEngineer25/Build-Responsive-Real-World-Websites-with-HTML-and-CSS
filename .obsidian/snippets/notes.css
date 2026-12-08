@@ -187,13 +187,13 @@
   color: #ffae57 !important;
 }
 
-/* INFO, WARNING, TIP - SOFT BLUE STYLE */
+/* INFO, WARNING, TIP - BLUE-GRAY STYLE */
 
 .callout[data-callout="info"],
 .callout[data-callout="warning"],
 .callout[data-callout="tip"] {
   --callout-color: 255, 174, 87;
-  background: #eaf1f8 !important;
+  background: #344b63 !important;
   border: none !important;
   border-left: 5px solid #ffae57 !important;
   border-radius: 12px !important;
@@ -205,13 +205,13 @@
 .callout[data-callout="warning"] .callout-title,
 .callout[data-callout="tip"] .callout-title {
   background: transparent !important;
-  color: #d98232 !important;
+  color: #ffae57 !important;
   padding: 12px 14px 6px !important;
 }
 
 /* Текст на заглавията */
 .callout .callout-title-inner {
-  color: #d98232 !important;
+  color: #ffae57 !important;
   font-weight: 700 !important;
 }
 
@@ -219,7 +219,7 @@
 .callout[data-callout="info"] .callout-icon,
 .callout[data-callout="warning"] .callout-icon,
 .callout[data-callout="tip"] .callout-icon {
-  color: #d98232 !important;
+  color: #ffae57 !important;
 }
 
 /* Съдържание */
@@ -227,6 +227,176 @@
 .callout[data-callout="warning"] .callout-content,
 .callout[data-callout="tip"] .callout-content {
   background: transparent !important;
-  color: #26384a !important;
+  color: #f0f3f7 !important;
   padding: 4px 14px 14px !important;
+}
+
+/* INFO, WARNING, TIP - FIELD LIGHTS STYLE */
+
+.callout[data-callout="info"],
+.callout[data-callout="warning"],
+.callout[data-callout="tip"] {
+  --callout-color: 255, 174, 87;
+  background: #1e1e1e !important;
+  border: none !important;
+  border-left: 5px solid #ffae57 !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+/* Заглавия */
+.callout[data-callout="info"] .callout-title,
+.callout[data-callout="warning"] .callout-title,
+.callout[data-callout="tip"] .callout-title {
+  background: transparent !important;
+  color: #ffae57 !important;
+  padding: 12px 14px 6px !important;
+}
+
+/* Текст на заглавията */
+.callout .callout-title-inner {
+  color: #ffae57 !important;
+  font-weight: 700 !important;
+}
+
+/* Икони */
+.callout[data-callout="info"] .callout-icon,
+.callout[data-callout="warning"] .callout-icon,
+.callout[data-callout="tip"] .callout-icon {
+  color: #ffae57 !important;
+}
+
+/* Съдържание */
+.callout[data-callout="info"] .callout-content,
+.callout[data-callout="warning"] .callout-content,
+.callout[data-callout="tip"] .callout-content {
+  background: transparent !important;
+  color: #f0f3f7 !important;
+  padding: 4px 14px 14px !important;
+}
+
+/* INFO, WARNING, TIP - FIELD LIGHTS STYLE */
+
+.callout[data-callout="info"],
+.callout[data-callout="warning"],
+.callout[data-callout="tip"] {
+  --callout-color: 255, 174, 87;
+  background: #292d35 !important;
+  border: none !important;
+  border-left: 5px solid #ffae57 !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+/* Заглавия */
+.callout[data-callout="info"] .callout-title,
+.callout[data-callout="warning"] .callout-title,
+.callout[data-callout="tip"] .callout-title {
+  background: transparent !important;
+  color: #ffae57 !important;
+  padding: 12px 14px 6px !important;
+}
+
+/* Текст на заглавията */
+.callout .callout-title-inner {
+  color: #ffae57 !important;
+  font-weight: 700 !important;
+}
+
+/* Икони */
+.callout[data-callout="info"] .callout-icon,
+.callout[data-callout="warning"] .callout-icon,
+.callout[data-callout="tip"] .callout-icon {
+  color: #ffae57 !important;
+}
+
+/* Съдържание */
+.callout[data-callout="info"] .callout-content,
+.callout[data-callout="warning"] .callout-content,
+.callout[data-callout="tip"] .callout-content {
+  background: transparent !important;
+  color: #f0f3f7 !important;
+  padding: 4px 14px 14px !important;
+}
+
+/* ЗАГЛАВИЯ ИЗВЪН БЛОКОВЕТЕ */
+
+.markdown-rendered h3 {
+  font-weight: 700 !important;
+  margin-bottom: 10px !important;
+}
+
+/* ВАЖНО - СИНЬО */
+
+.markdown-rendered h3:has(+ .callout[data-callout="info"]) {
+  color: #63b3ed !important;
+}
+
+/* ЗАДЪЛЖИТЕЛНО ДА СЕ ЗНАЕ - ОРАНЖЕВО */
+
+.markdown-rendered h3:has(+ .callout[data-callout="warning"]) {
+  color: #ffae57 !important;
+}
+
+/* ОБЪРНИ ВНИМАНИЕ - ЗЕЛЕНО */
+
+.markdown-rendered h3:has(+ .callout[data-callout="tip"]) {
+  color: #65d6a6 !important;
+}
+
+/* ОБЩА ОСНОВА НА БЛОКОВЕТЕ */
+
+.callout[data-callout="info"],
+.callout[data-callout="warning"],
+.callout[data-callout="tip"] {
+  background: #292d35 !important;
+  border: none !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+/* ВАЖНО - СИНЯ ЛЯВА ЛИНИЯ И ИКОНА */
+
+.callout[data-callout="info"] {
+  --callout-color: 99, 179, 237;
+  border-left: 5px solid #63b3ed !important;
+}
+
+/* ЗАДЪЛЖИТЕЛНО ДА СЕ ЗНАЕ - ОРАНЖЕВА ЛЯВА ЛИНИЯ И ИКОНА */
+
+.callout[data-callout="warning"] {
+  --callout-color: 255, 174, 87;
+  border-left: 5px solid #ffae57 !important;
+}
+
+/* ОБЪРНИ ВНИМАНИЕ - ЗЕЛЕНА ЛЯВА ЛИНИЯ И ИКОНА */
+
+.callout[data-callout="tip"] {
+  --callout-color: 101, 214, 166;
+  border-left: 5px solid #65d6a6 !important;
+}
+
+/* ИКОНИТЕ ОСТАВАТ ВИДИМИ */
+
+.callout .callout-title {
+  display: flex !important;
+  background: transparent !important;
+}
+
+.callout .callout-icon {
+  opacity: 1 !important;
+}
+
+/* СКРИВАМЕ САМО ВЪТРЕШНИЯ ТЕКСТ НА ЗАГЛАВИЕТО */
+
+.callout .callout-title-inner {
+  display: none !important;
+}
+
+/* ТЕКСТ В БЛОКОВЕТЕ */
+
+.callout .callout-content {
+  background: transparent !important;
+  color: #f0f3f7 !important;
+  padding: 8px 16px 14px !important;
 }

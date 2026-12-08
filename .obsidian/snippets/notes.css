@@ -479,3 +479,119 @@
 .markdown-source-view.mod-cm6 .cm-header {
   color: #da291c !important;
 }
+
+/* =========================================
+   ЗАГЛАВИЯ – MANCHESTER UNITED
+   ДВУЦВЕТНА МАСКА
+   ========================================= */
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  background: linear-gradient(
+    90deg,
+    #da291c 0%,
+    #da291c 50%,
+    #ffffff 50%,
+    #ffffff 100%
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  font-weight: 800 !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-header {
+  color: #da291c !important;
+}
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  background: linear-gradient(
+    to bottom,
+    #da291c 0%,
+    #da291c 50%,
+    #ffffff 50%,
+    #ffffff 100%
+  ) !important;
+
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+  font-weight: 800 !important;
+}
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  background: linear-gradient(
+    to right,
+    #da291c 0%,
+    #da291c 50%,
+    #ffffff 50%,
+    #ffffff 100%
+  ) !important;
+
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+  font-weight: 800 !important;
+}
+
+/* ЗАГЛАВИЯ – MANCHESTER UNITED */
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3 {
+  display: inline-block !important;
+  background: linear-gradient(
+    90deg,
+    #da291c 0%,
+    #da291c 50%,
+    #ffffff 50%,
+    #ffffff 100%
+  ) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* ЗАГЛАВИЯ – ЧЕРВЕНО В СТИЛ NATOURS */
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view h5,
+.markdown-preview-view h6,
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  background-image: linear-gradient(to right, #da291c, #da291c) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}

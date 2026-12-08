@@ -3,5 +3,8 @@
   "theme": "obsidian",
   "textFontFamily": "Times New Roman",
   "monospaceFontFamily": "Times New Roman",
-  "cssTheme": "ITS Theme"
+  "cssTheme": "ITS Theme",
+  "enabledCssSnippets": [
+    "callout-customizer"
+  ]
 }

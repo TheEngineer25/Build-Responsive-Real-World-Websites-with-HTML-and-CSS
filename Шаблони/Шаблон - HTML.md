@@ -14,18 +14,20 @@ const existing = app.vault.getMarkdownFiles()
 
 const next = String(Math.max(0, ...existing) + 1).padStart(2, "0");
 const newTitle = `${next}. ${currentTitle}`;
+const topic = currentTitle.replace(/^\d+\.\s*/, "");
 
 await tp.file.rename(newTitle);
 
-tR += `# 🟠💻 ${newTitle}`;
+tR += `# 💻 ${newTitle}`;
 %>
 
 ---
 date: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
-> [!abstract|blue] HTML • ОСНОВИ
-> **НИВО:** Начинаещ
+| 📚 УЧЕБЕН КУРС | 📖 ТЕМА | 🎯 НИВО |
+|:---:|:---:|:---:|
+| **СЪЗДАВАНЕ НА АДАПТИВНИ УЕБСАЙТОВЕ С HTML И CSS** | **<% topic %>** | **НАЧИНАЕЩ** |
 
 ## 📖 Въведение
 

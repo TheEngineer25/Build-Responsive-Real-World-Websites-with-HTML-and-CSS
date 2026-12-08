@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b40a7b7c2e590a7e",
+            "id": "70d1322ba1968b9a",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -20,23 +20,8 @@
               "icon": "lucide-file",
               "title": "Шаблон - HTML"
             }
-          },
-          {
-            "id": "70d1322ba1968b9a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01. Въведение в HTML/01. тест.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "01. тест"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -114,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "01. Въведение в HTML/01. тест.md",
+                "file": "Шаблони/Шаблон - HTML.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "01. Въведение в HTML/01. тест.md",
+                "file": "Шаблони/Шаблон - HTML.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01. Въведение в HTML/01. тест.md",
+                "file": "Шаблони/Шаблон - HTML.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -207,8 +192,8 @@
   },
   "active": "70d1322ba1968b9a",
   "lastOpenFiles": [
-    "Шаблони/Шаблон - HTML.md",
     "01. Въведение в HTML/01. тест.md",
+    "Шаблони/Шаблон - HTML.md",
     "01. Въведение в HTML/въведение.md",
     "01. Въведение в HTML/02. HTML структура на документа.md",
     "Шаблони",

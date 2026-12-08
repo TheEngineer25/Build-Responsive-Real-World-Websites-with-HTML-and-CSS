@@ -162,3 +162,71 @@
   background: rgba(67, 167, 123, 0.14) !important;
   border-top: 4px solid rgba(67, 167, 123, 0.14) !important;
 }
+
+/* =================================
+   ЗАГЛАВИЯ - FIELD LIGHTS ORANGE
+================================= */
+
+/* Заглавия в лекциите */
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  color: #ffae57 !important;
+}
+
+/* Заглавия на Callouts */
+.markdown-rendered .callout-title-inner {
+  color: #ffae57 !important;
+}
+
+/* Заглавия в Live Preview */
+.markdown-source-view.mod-cm6 .cm-header {
+  color: #ffae57 !important;
+}
+
+/* INFO, WARNING, TIP - SOFT BLUE STYLE */
+
+.callout[data-callout="info"],
+.callout[data-callout="warning"],
+.callout[data-callout="tip"] {
+  --callout-color: 255, 174, 87;
+  background: #eaf1f8 !important;
+  border: none !important;
+  border-left: 5px solid #ffae57 !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+/* Заглавия */
+.callout[data-callout="info"] .callout-title,
+.callout[data-callout="warning"] .callout-title,
+.callout[data-callout="tip"] .callout-title {
+  background: transparent !important;
+  color: #d98232 !important;
+  padding: 12px 14px 6px !important;
+}
+
+/* Текст на заглавията */
+.callout .callout-title-inner {
+  color: #d98232 !important;
+  font-weight: 700 !important;
+}
+
+/* Икони */
+.callout[data-callout="info"] .callout-icon,
+.callout[data-callout="warning"] .callout-icon,
+.callout[data-callout="tip"] .callout-icon {
+  color: #d98232 !important;
+}
+
+/* Съдържание */
+.callout[data-callout="info"] .callout-content,
+.callout[data-callout="warning"] .callout-content,
+.callout[data-callout="tip"] .callout-content {
+  background: transparent !important;
+  color: #26384a !important;
+  padding: 4px 14px 14px !important;
+}

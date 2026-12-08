@@ -25,8 +25,8 @@ tR += `# 💻 ${newTitle}`;
 date: <% tp.date.now("YYYY-MM-DD") %>
 ---
 
-<div class="lesson-cards">
 
+<div class="lesson-cards">
   <div class="lesson-card course">
     <div class="lesson-card-icon">
       <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -37,7 +37,6 @@ date: <% tp.date.now("YYYY-MM-DD") %>
     <div class="lesson-card-label">УЧЕБЕН КУРС</div>
     <div class="lesson-card-value">СЪЗДАВАНЕ НА АДАПТИВНИ УЕБСАЙТОВЕ С HTML И CSS</div>
   </div>
-
   <div class="lesson-card topic">
     <div class="lesson-card-icon">
       <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -46,9 +45,8 @@ date: <% tp.date.now("YYYY-MM-DD") %>
       </svg>
     </div>
     <div class="lesson-card-label">ТЕМА</div>
-    <div class="lesson-card-value"><% topic %></div>
+    <div class="lesson-card-value">д</div>
   </div>
-
   <div class="lesson-card level">
     <div class="lesson-card-icon">
       <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -61,8 +59,8 @@ date: <% tp.date.now("YYYY-MM-DD") %>
     <div class="lesson-card-label">НИВО</div>
     <div class="lesson-card-value">НАЧИНАЕЩ</div>
   </div>
-
 </div>
+
 
 ## 📖 Въведение
 

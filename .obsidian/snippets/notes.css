@@ -229,3 +229,253 @@
   border: 1px solid #43a77b !important;
   border-radius: 14px !important;
 }
+
+.lesson-cards {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+}
+
+.lesson-card.course {
+  background-color: rgba(67, 134, 216, 0.25) !important;
+  border: 2px solid #4386d8 !important;
+  border-radius: 14px !important;
+  padding: 18px !important;
+}
+
+.lesson-card.topic {
+  background-color: rgba(155, 120, 223, 0.25) !important;
+  border: 2px solid #9b78df !important;
+  border-radius: 14px !important;
+  padding: 18px !important;
+}
+
+.lesson-card.level {
+  background-color: rgba(67, 167, 123, 0.25) !important;
+  border: 2px solid #43a77b !important;
+  border-radius: 14px !important;
+  padding: 18px !important;
+}
+
+/* УЧЕБНИ ПЛОЧКИ – ОСНОВНА ПОДРЕДБА */
+
+.lesson-cards {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+  margin: 20px 0 !important;
+  align-items: stretch !important;
+}
+
+.lesson-cards > .lesson-card {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 18px !important;
+  box-sizing: border-box !important;
+  border-radius: 14px !important;
+  overflow: hidden !important;
+}
+
+/* УЧЕБЕН КУРС – СИНЬО */
+
+.lesson-cards > .lesson-card.course {
+  background: rgba(67, 134, 216, 0.14) !important;
+  border: 1px solid rgba(67, 134, 216, 0.35) !important;
+  border-top: 4px solid rgba(67, 134, 216, 0.14) !important;
+}
+
+/* ТЕМА – ЛИЛАВО */
+
+.lesson-cards > .lesson-card.topic {
+  background: rgba(155, 120, 223, 0.14) !important;
+  border: 1px solid rgba(155, 120, 223, 0.35) !important;
+  border-top: 4px solid rgba(155, 120, 223, 0.14) !important;
+}
+
+/* НИВО – ЗЕЛЕНО */
+
+.lesson-cards > .lesson-card.level {
+  background: rgba(67, 167, 123, 0.14) !important;
+  border: 1px solid rgba(67, 167, 123, 0.35) !important;
+  border-top: 4px solid rgba(67, 167, 123, 0.14) !important;
+}
+
+/* ИКОНИ */
+
+.lesson-card-icon {
+  width: 30px !important;
+  height: 30px !important;
+  margin-bottom: 12px !important;
+  flex-shrink: 0 !important;
+}
+
+.lesson-card-icon svg {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  fill: none !important;
+  stroke: currentColor !important;
+  stroke-width: 1.8 !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+
+.lesson-card.course .lesson-card-icon {
+  color: #4386d8 !important;
+}
+
+.lesson-card.topic .lesson-card-icon {
+  color: #9b78df !important;
+}
+
+.lesson-card.level .lesson-card-icon {
+  color: #43a77b !important;
+}
+
+/* ТЕКСТ */
+
+.lesson-card-label {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 1px !important;
+  margin-bottom: 7px !important;
+  opacity: 0.85 !important;
+}
+
+.lesson-card-value {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+}
+
+.lesson-card.course .lesson-card-value {
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+  letter-spacing: 0.2px !important;
+}
+
+/* ЦЕНТРИРАНЕ НА СЪДЪРЖАНИЕТО В ПЛОЧКИТЕ */
+
+.lesson-cards > .lesson-card {
+  align-items: center !important;
+  text-align: center !important;
+}
+
+.lesson-card-icon {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.lesson-card-label,
+.lesson-card-value {
+  width: 100% !important;
+  text-align: center !important;
+}
+
+/* =========================================
+   1. ЗАГЛАВИЯ – MANCHESTER UNITED STYLE
+   ========================================= */
+
+.markdown-rendered h1,
+.markdown-rendered h2,
+.markdown-rendered h3,
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  background: repeating-linear-gradient(
+    135deg,
+    #da291c 0px,
+    #da291c 9px,
+    #ffffff 9px,
+    #ffffff 15px
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+
+  font-weight: 800 !important;
+}
+
+/* Заглавия в редактора */
+.markdown-source-view.mod-cm6 .cm-header {
+  color: #da291c !important;
+}
+
+/* =========================================
+   1. ЗАГЛАВИЯ – MANCHESTER UNITED STYLE
+   ========================================= */
+
+/* H1 – ОСНОВНО ЗАГЛАВИЕ */
+
+.markdown-rendered h1 {
+  background: repeating-linear-gradient(
+    135deg,
+    #da291c 0px,
+    #da291c 12px,
+    #ffffff 12px,
+    #ffffff 18px
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  font-weight: 900 !important;
+}
+
+/* H2 – ПОДЗАГЛАВИЯ */
+
+.markdown-rendered h2 {
+  background: repeating-linear-gradient(
+    135deg,
+    #da291c 0px,
+    #da291c 15px,
+    #ffffff 15px,
+    #ffffff 19px
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  font-weight: 800 !important;
+}
+
+/* H3 – ВТОРОСТЕПЕННИ ЗАГЛАВИЯ */
+
+.markdown-rendered h3 {
+  background: linear-gradient(
+    110deg,
+    #da291c 0%,
+    #da291c 55%,
+    #ffffff 100%
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  font-weight: 750 !important;
+}
+
+/* H4–H6 – АКЦЕНТНИ ЗАГЛАВИЯ */
+
+.markdown-rendered h4,
+.markdown-rendered h5,
+.markdown-rendered h6 {
+  color: #da291c !important;
+  -webkit-text-fill-color: #da291c !important;
+  font-weight: 700 !important;
+}
+
+/* ЗАГЛАВИЯ В РЕДАКТОРА */
+
+.markdown-source-view.mod-cm6 .cm-header {
+  color: #da291c !important;
+}
